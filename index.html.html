@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>HAL LOGIN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Halaman Login</h2>
+
+    <form onsubmit="return validasiForm()">
+        <input type="text" id="npm" placeholder="Masukkan NPM" required>
+        <input type="text" id="gmail" placeholder="Masukkan Gmail" required>
+        <button type="submit">MASUK</button>
+    </form>
+</div>
+
+<script>
+function validasiForm() {
+    var npm = document.getElementById("npm").value;
+    var gmail = document.getElementById("gmail").value;
+    var error = document.getElementById("error");
+
+    if (!gmail.includes("@")) {
+        error.innerHTML = "A";
+        return false;
+    }
+
+    window.location.href = "biodata.html";
+    return false;
+}
+</script>
+
+</body>
+</html>
